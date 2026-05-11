@@ -1,0 +1,9 @@
+[
+  {
+    "Email": "admin@libraflow.local",
+    "FirstName": "LibraFlow",
+    "LastName": "Admin",
+    "Password": "Admin123!",
+    "UserGroups": ["LibraryAdmin"]
+  }
+]

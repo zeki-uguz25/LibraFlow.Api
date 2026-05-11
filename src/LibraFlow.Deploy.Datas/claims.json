@@ -1,0 +1,38 @@
+[
+  {
+    "Code": "LibraryAdmin",
+    "IsSystemRole": true,
+    "Name": "Kütüphane Yöneticisi",
+    "GroupPermissions": [
+      "auths.get-login-log",
+      "books.get", "books.create", "books.update", "books.delete",
+      "authors.get", "authors.create", "authors.update", "authors.delete",
+      "categories.get", "categories.create", "categories.update", "categories.delete",
+      "members.get", "members.create", "members.update", "members.delete",
+      "loans.get", "loans.get-all", "loans.create", "loans.return",
+      "fines.get", "fines.get-all", "fines.pay",
+      "support.get", "support.get-all", "support.create", "support.update-status"
+    ]
+  },
+  {
+    "Code": "Librarian",
+    "IsSystemRole": false,
+    "Name": "Kütüphaneci",
+    "GroupPermissions": [
+      "books.get", "authors.get", "categories.get",
+      "members.get", "members.create", "members.update",
+      "loans.get", "loans.get-all", "loans.create", "loans.return",
+      "fines.get", "fines.get-all", "fines.pay",
+      "support.get", "support.get-all", "support.update-status"
+    ]
+  },
+  {
+    "Code": "Member",
+    "IsSystemRole": false,
+    "Name": "Üye",
+    "GroupPermissions": [
+      "books.get", "authors.get", "categories.get", "loans.get",
+      "fines.get", "support.get", "support.create"
+    ]
+  }
+]

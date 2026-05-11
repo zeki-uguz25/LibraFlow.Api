@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="UserNotFoundMessage" xml:space="preserve">
+    <value>Benutzer nicht gefunden.</value>
+  </data>
+  <data name="EmailAlreadyInUseMessage" xml:space="preserve">
+    <value>Diese E-Mail-Adresse wird bereits verwendet.</value>
+  </data>
+  <data name="IncorrectLoginInformation" xml:space="preserve">
+    <value>Falsche E-Mail oder falsches Passwort.</value>
+  </data>
+  <data name="ForgotPasswordSubject" xml:space="preserve">
+    <value>Passwort zurücksetzen</value>
+  </data>
+  <data name="ForgotPasswordBody" xml:space="preserve">
+    <value>Klicken Sie auf den folgenden Link, um Ihr Passwort zurückzusetzen: {0}</value>
+  </data>
+  <data name="VerifyEmailSubject" xml:space="preserve">
+    <value>E-Mail-Adresse bestätigen</value>
+  </data>
+  <data name="VerifyEmailBody" xml:space="preserve">
+    <value>Klicken Sie auf den folgenden Link, um Ihre E-Mail-Adresse zu bestätigen: {0}</value>
+  </data>
+  <data name="BookNotFoundMessage" xml:space="preserve">
+    <value>Buch nicht gefunden.</value>
+  </data>
+  <data name="AuthorNotFoundMessage" xml:space="preserve">
+    <value>Autor nicht gefunden.</value>
+  </data>
+  <data name="CategoryNotFoundMessage" xml:space="preserve">
+    <value>Kategorie nicht gefunden.</value>
+  </data>
+  <data name="MemberNotFoundMessage" xml:space="preserve">
+    <value>Mitglied nicht gefunden.</value>
+  </data>
+  <data name="LoanNotFoundMessage" xml:space="preserve">
+    <value>Ausleihe nicht gefunden.</value>
+  </data>
+  <data name="BookNotAvailableMessage" xml:space="preserve">
+    <value>Dieses Buch ist nicht zum Ausleihen verfügbar.</value>
+  </data>
+  <data name="LoanAlreadyReturnedMessage" xml:space="preserve">
+    <value>Diese Ausleihe wurde bereits zurückgegeben.</value>
+  </data>
+</root>

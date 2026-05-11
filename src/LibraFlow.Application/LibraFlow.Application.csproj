@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MediatR" Version="14.1.0" />
+    <PackageReference Include="FluentValidation" Version="11.11.0" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="11.11.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\LibraFlow.Domain\LibraFlow.Domain.csproj" />
+    <ProjectReference Include="..\core\OpenCrafter.Core.Application\OpenCrafter.Core.Application.csproj" />
+    <ProjectReference Include="..\core\OpenCrafter.Core.Exceptions\OpenCrafter.Core.Exceptions.csproj" />
+    <ProjectReference Include="..\core\OpenCrafter.Core.Extensions\OpenCrafter.Core.Extensions.csproj" />
+    <ProjectReference Include="..\core\OpenCrafter.Core.Mailing\OpenCrafter.Core.Mailing.csproj" />
+    <ProjectReference Include="..\core\OpenCrafter.Core.Security\OpenCrafter.Core.Security.csproj" />
+    <ProjectReference Include="..\core\OpenCrafter.Core.Persistence\OpenCrafter.Core.Persistence.csproj" />
+    <ProjectReference Include="..\core\OpenCrafter.Core.Translation\OpenCrafter.Core.Translation.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="Resources\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Update="Resources\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

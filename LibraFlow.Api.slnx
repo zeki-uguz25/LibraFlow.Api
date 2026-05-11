@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/src/">
+    <Folder Name="/src/core/">
+      <Project Path="src/core/OpenCrafter.Core.Application/OpenCrafter.Core.Application.csproj" />
+      <Project Path="src/core/OpenCrafter.Core.Exceptions/OpenCrafter.Core.Exceptions.csproj" />
+      <Project Path="src/core/OpenCrafter.Core.Extensions/OpenCrafter.Core.Extensions.csproj" />
+      <Project Path="src/core/OpenCrafter.Core.Logging/OpenCrafter.Core.Logging.csproj" />
+      <Project Path="src/core/OpenCrafter.Core.Mailing/OpenCrafter.Core.Mailing.csproj" />
+      <Project Path="src/core/OpenCrafter.Core.Persistence/OpenCrafter.Core.Persistence.csproj" />
+      <Project Path="src/core/OpenCrafter.Core.Security/OpenCrafter.Core.Security.csproj" />
+      <Project Path="src/core/OpenCrafter.Core.Translation/OpenCrafter.Core.Translation.csproj" />
+    </Folder>
+    <Project Path="src/LibraFlow.Api/LibraFlow.Api.csproj" />
+    <Project Path="src/LibraFlow.Application/LibraFlow.Application.csproj" />
+    <Project Path="src/LibraFlow.Deploy.Datas/LibraFlow.Deploy.Datas.shproj" />
+    <Project Path="src/LibraFlow.Domain/LibraFlow.Domain.csproj" />
+    <Project Path="src/LibraFlow.Infrastructure/LibraFlow.Infrastructure.csproj" />
+    <Project Path="src/LibraFlow.Persistence/LibraFlow.Persistence.csproj" />
+  </Folder>
+</Solution>

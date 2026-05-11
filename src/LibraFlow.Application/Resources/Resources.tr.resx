@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="UserNotFoundMessage" xml:space="preserve">
+    <value>Kullanıcı bulunamadı.</value>
+  </data>
+  <data name="EmailAlreadyInUseMessage" xml:space="preserve">
+    <value>Bu e-posta adresi zaten kullanımda.</value>
+  </data>
+  <data name="IncorrectLoginInformation" xml:space="preserve">
+    <value>E-posta veya şifre hatalı.</value>
+  </data>
+  <data name="ForgotPasswordSubject" xml:space="preserve">
+    <value>Şifrenizi Sıfırlayın</value>
+  </data>
+  <data name="ForgotPasswordBody" xml:space="preserve">
+    <value>Şifrenizi sıfırlamak için aşağıdaki bağlantıya tıklayın: {0}</value>
+  </data>
+  <data name="VerifyEmailSubject" xml:space="preserve">
+    <value>E-Posta Adresinizi Doğrulayın</value>
+  </data>
+  <data name="VerifyEmailBody" xml:space="preserve">
+    <value>E-posta adresinizi doğrulamak için aşağıdaki bağlantıya tıklayın: {0}</value>
+  </data>
+  <data name="BookNotFoundMessage" xml:space="preserve">
+    <value>Kitap bulunamadı.</value>
+  </data>
+  <data name="AuthorNotFoundMessage" xml:space="preserve">
+    <value>Yazar bulunamadı.</value>
+  </data>
+  <data name="CategoryNotFoundMessage" xml:space="preserve">
+    <value>Kategori bulunamadı.</value>
+  </data>
+  <data name="MemberNotFoundMessage" xml:space="preserve">
+    <value>Üye bulunamadı.</value>
+  </data>
+  <data name="LoanNotFoundMessage" xml:space="preserve">
+    <value>Ödünç kaydı bulunamadı.</value>
+  </data>
+  <data name="BookNotAvailableMessage" xml:space="preserve">
+    <value>Bu kitap ödünç vermek için uygun değil.</value>
+  </data>
+  <data name="LoanAlreadyReturnedMessage" xml:space="preserve">
+    <value>Bu ödünç kaydı zaten iade edilmiş.</value>
+  </data>
+</root>

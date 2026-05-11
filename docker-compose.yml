@@ -1,0 +1,39 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: libraflow-postgres
+    environment:
+      POSTGRES_DB: libraflow
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build:
+      context: .
+      dockerfile: src/LibraFlow.Api/Dockerfile
+    container_name: libraflow-api
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - ConnectionStrings__DefaultConnection=Host=postgres;Database=libraflow;Username=postgres;Password=postgres
+      - JwtSettings__SecretKey=LibraFlow-Super-Secret-Key-That-Is-At-Least-32-Characters-Long!
+      - JwtSettings__Issuer=LibraFlow.Api
+      - JwtSettings__Audience=LibraFlow.Client
+    ports:
+      - "8080:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  postgres_data:

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="UserNotFoundMessage" xml:space="preserve">
+    <value>User not found.</value>
+  </data>
+  <data name="EmailAlreadyInUseMessage" xml:space="preserve">
+    <value>This email address is already in use.</value>
+  </data>
+  <data name="IncorrectLoginInformation" xml:space="preserve">
+    <value>Incorrect email or password.</value>
+  </data>
+  <data name="ForgotPasswordSubject" xml:space="preserve">
+    <value>Reset Your Password</value>
+  </data>
+  <data name="ForgotPasswordBody" xml:space="preserve">
+    <value>Click the link below to reset your password: {0}</value>
+  </data>
+  <data name="VerifyEmailSubject" xml:space="preserve">
+    <value>Verify Your Email Address</value>
+  </data>
+  <data name="VerifyEmailBody" xml:space="preserve">
+    <value>Click the link below to verify your email address: {0}</value>
+  </data>
+  <data name="BookNotFoundMessage" xml:space="preserve">
+    <value>Book not found.</value>
+  </data>
+  <data name="AuthorNotFoundMessage" xml:space="preserve">
+    <value>Author not found.</value>
+  </data>
+  <data name="CategoryNotFoundMessage" xml:space="preserve">
+    <value>Category not found.</value>
+  </data>
+  <data name="MemberNotFoundMessage" xml:space="preserve">
+    <value>Member not found.</value>
+  </data>
+  <data name="LoanNotFoundMessage" xml:space="preserve">
+    <value>Loan not found.</value>
+  </data>
+  <data name="BookNotAvailableMessage" xml:space="preserve">
+    <value>This book is not available for loan.</value>
+  </data>
+  <data name="LoanAlreadyReturnedMessage" xml:space="preserve">
+    <value>This loan has already been returned.</value>
+  </data>
+  <data name="FineNotFoundMessage" xml:space="preserve">
+    <value>Fine not found.</value>
+  </data>
+  <data name="FineAlreadyPaidMessage" xml:space="preserve">
+    <value>This fine has already been paid.</value>
+  </data>
+  <data name="SupportTicketNotFoundMessage" xml:space="preserve">
+    <value>Support ticket not found.</value>
+  </data>
+</root>

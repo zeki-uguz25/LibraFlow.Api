@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Autofac" Version="8.3.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.14">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Autofac.Extensions.DependencyInjection" Version="10.0.0" />
+    <PackageReference Include="FluentValidation.AspNetCore" Version="11.3.0" />
+    <PackageReference Include="MediatR" Version="14.1.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.14" />
+    <PackageReference Include="Serilog.AspNetCore" Version="9.0.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="7.3.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\LibraFlow.Application\LibraFlow.Application.csproj" />
+    <ProjectReference Include="..\LibraFlow.Infrastructure\LibraFlow.Infrastructure.csproj" />
+    <ProjectReference Include="..\LibraFlow.Persistence\LibraFlow.Persistence.csproj" />
+    <ProjectReference Include="..\core\OpenCrafter.Core.Exceptions\OpenCrafter.Core.Exceptions.csproj" />
+    <ProjectReference Include="..\core\OpenCrafter.Core.Logging\OpenCrafter.Core.Logging.csproj" />
+    <ProjectReference Include="..\core\OpenCrafter.Core.Translation\OpenCrafter.Core.Translation.csproj" />
+  </ItemGroup>
+</Project>

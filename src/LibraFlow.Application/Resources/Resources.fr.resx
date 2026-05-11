@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="UserNotFoundMessage" xml:space="preserve">
+    <value>Utilisateur introuvable.</value>
+  </data>
+  <data name="EmailAlreadyInUseMessage" xml:space="preserve">
+    <value>Cette adresse e-mail est déjà utilisée.</value>
+  </data>
+  <data name="IncorrectLoginInformation" xml:space="preserve">
+    <value>E-mail ou mot de passe incorrect.</value>
+  </data>
+  <data name="ForgotPasswordSubject" xml:space="preserve">
+    <value>Réinitialisez votre mot de passe</value>
+  </data>
+  <data name="ForgotPasswordBody" xml:space="preserve">
+    <value>Cliquez sur le lien ci-dessous pour réinitialiser votre mot de passe: {0}</value>
+  </data>
+  <data name="VerifyEmailSubject" xml:space="preserve">
+    <value>Vérifiez votre adresse e-mail</value>
+  </data>
+  <data name="VerifyEmailBody" xml:space="preserve">
+    <value>Cliquez sur le lien ci-dessous pour vérifier votre adresse e-mail: {0}</value>
+  </data>
+  <data name="BookNotFoundMessage" xml:space="preserve">
+    <value>Livre introuvable.</value>
+  </data>
+  <data name="AuthorNotFoundMessage" xml:space="preserve">
+    <value>Auteur introuvable.</value>
+  </data>
+  <data name="CategoryNotFoundMessage" xml:space="preserve">
+    <value>Catégorie introuvable.</value>
+  </data>
+  <data name="MemberNotFoundMessage" xml:space="preserve">
+    <value>Membre introuvable.</value>
+  </data>
+  <data name="LoanNotFoundMessage" xml:space="preserve">
+    <value>Prêt introuvable.</value>
+  </data>
+  <data name="BookNotAvailableMessage" xml:space="preserve">
+    <value>Ce livre n'est pas disponible pour le prêt.</value>
+  </data>
+  <data name="LoanAlreadyReturnedMessage" xml:space="preserve">
+    <value>Ce prêt a déjà été retourné.</value>
+  </data>
+</root>
